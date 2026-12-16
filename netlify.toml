@@ -43,6 +43,12 @@
 # clean blog URLs: /blog/<slug>.html -> /blog/<slug> (canonical form since 2026-12-15).
 # Add a rule here for every new post.
 [[redirects]]
+  from = "/blog/phoenix-retail-outlook-2027.html"
+  to = "/blog/phoenix-retail-outlook-2027"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/1031-exchange-playbook.html"
   to = "/blog/1031-exchange-playbook"
   status = 301

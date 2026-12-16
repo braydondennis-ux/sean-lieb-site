@@ -351,6 +351,13 @@
   .faq-item h3{font-family:var(--disp);font-weight:700;text-transform:none;letter-spacing:0;font-size:20px;color:var(--ink);margin-bottom:9px}
   .faq-item p{font-family:var(--cond);color:var(--body);font-size:16.5px;max-width:840px}
   .faq-item p a{color:var(--orange)}
+  .rev .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1080px;margin:8px auto 36px;text-align:left}
+  .rev .q{margin:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:26px 26px 22px;display:flex;flex-direction:column}
+  .rev .qs{color:#ffc107;font-size:15px;letter-spacing:3px}
+  .rev blockquote{margin:12px 0 18px;font-family:var(--cond);font-size:16px;line-height:1.6;color:rgba(255,255,255,.92)}
+  .rev figcaption{margin-top:auto;font-family:var(--cond);font-size:14px;color:rgba(255,255,255,.72)}
+  .rev figcaption b{display:block;font-family:var(--disp);font-weight:700;color:#fff;font-size:16px}
+  @media(max-width:920px){.rev .quotes{grid-template-columns:1fr}}
   .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
 
@@ -558,6 +565,16 @@
       <a href="/blog/" class="more">All articles</a>
     </div>
     <div class="ins-grid reveal">
+      <a class="post" href="/blog/phoenix-retail-outlook-2027">
+        <div class="ph"><img loading="lazy" src="assets/sprouts-grocery-anchored-center.jpg" width="1600" height="1067" alt="Phoenix Retail Heading Into 2027: What the Numbers Actually Say"></div>
+        <div class="pb">
+          <span class="cat">Market Report</span>
+          <h3>Phoenix Retail Heading Into 2027: What the Numbers Actually Say</h3>
+          <p class="ex">Headline vacancy still looks great, but Phoenix retail is splitting by space size heading into 2027. Here&#x27;s what that means for landlords, tenants and buyers.</p>
+          <div class="meta">Dec 15, 2026 · 6 min read</div>
+          <span class="more">Read more</span>
+        </div>
+      </a>
       <a class="post" href="/blog/arizona-anchor-backfill">
         <div class="ph"><img loading="lazy" src="assets/hero-arizona-anchor-backfill.jpg" width="1600" height="1211" alt="Anchor Backfill: Arizona&#x27;s Best Big-Box Deals Right Now"></div>
         <div class="pb">
@@ -575,16 +592,6 @@
           <h3>Drive-Thru QSR: Why Net-Lease Buyers Keep Circling Arizona</h3>
           <p class="ex">Drive-thru QSR net-lease deals remain some of the most fought-over paper in Arizona retail. Here&#x27;s why the demand isn&#x27;t slowing down.</p>
           <div class="meta">Oct 5, 2026 · 5 min read</div>
-          <span class="more">Read more</span>
-        </div>
-      </a>
-<a class="post" href="/blog/arizona-ios">
-        <div class="ph"><img loading="lazy" src="assets/hero-arizona-ios.jpg" width="1600" height="1069" alt="Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play"></div>
-        <div class="pb">
-          <span class="cat">Investment</span>
-          <h3>Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play</h3>
-          <p class="ex">Fenced yards and trailer lots aren&#x27;t glamorous, but in Arizona they&#x27;re quietly outperforming on cash flow. Here&#x27;s why IOS deserves a second look.</p>
-          <div class="meta">Oct 2, 2026 · 5 min read</div>
           <span class="more">Read more</span>
         </div>
       </a>
@@ -700,7 +707,12 @@
     <div class="src">Google Rating</div>
     <h2>A perfect score, earned deal by deal.</h2>
     <p>Sean's Google Business profile carries a flawless 5.0 across 17 reviews — a reflection of the responsiveness, market knowledge and results his clients experience.</p>
-    <a class="btn btn-orange" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Sean+Lieb+-+LevRose+Commercial+Real+Estate/@33.5006575,-111.9215814,17z/data=!4m6!3m5!1s0x872b0b4afbaf2357:0x3d9da6d7be279368!8m2!3d33.5006575!4d-111.9215814!16s%2Fg%2F11t2rnrfrj">Read on Google</a>
+    <div class="quotes">
+      <figure class="q"><div class="qs">★★★★★</div><blockquote>&ldquo;Not only did he present us with good retail value add opportunities, but once we decided to move forward and purchase, he was brought in on the leasing side to help us fill vacancy. He helped us sign a number of tenants that helped increase the value of our shopping centers.&rdquo;</blockquote><figcaption><b>Leo</b><span>Retail investor · Greater Phoenix</span></figcaption></figure>
+      <figure class="q"><div class="qs">★★★★★</div><blockquote>&ldquo;I have had the pleasure of working with Sean for over five years on a variety of commercial real estate transactions, including leasing and sales&hellip; His honesty, reliability, and exceptional negotiation skills make him a true asset to any team or transaction.&rdquo;</blockquote><figcaption><b>Ganesh</b><span>Client · Leasing &amp; sales</span></figcaption></figure>
+      <figure class="q"><div class="qs">★★★★★</div><blockquote>&ldquo;Just secured my first retail location for my upcoming business with Sean as my broker&hellip; He is professional, extremely knowledgeable, honest, reliable, and very prompt!&rdquo;</blockquote><figcaption><b>Shiggy</b><span>Retail tenant</span></figcaption></figure>
+    </div>
+    <a class="btn btn-orange" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Sean+Lieb+-+LevRose+Commercial+Real+Estate/@33.5006575,-111.9215814,17z/data=!4m6!3m5!1s0x872b0b4afbaf2357:0x3d9da6d7be279368!8m2!3d33.5006575!4d-111.9215814!16s%2Fg%2F11t2rnrfrj">Read all 17 reviews on Google</a>
   </div>
 </section>
 
