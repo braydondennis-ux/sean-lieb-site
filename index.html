@@ -845,7 +845,10 @@
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
   /* ---- Push every lead into GoHighLevel (and keep Netlify capture) ---- */
-  const GHL_HOOK="https://services.leadconnectorhq.com/hooks/l0ZXFHV5dLSdYmXCgISd/webhook-trigger/ba12a040-69a3-4b25-a0ca-eb089f893fe6";
+  // GA4 event that waits (max 800ms) so it is sent before the redirect
+  function track(name,params){return new Promise(res=>{let d=false;const f=()=>{if(!d){d=true;res();}};
+    try{gtag("event",name,Object.assign({transport_type:"beacon",event_callback:f},params||{}));}catch(e){f();}
+    setTimeout(f,800);});}
   const enc=(fd)=>new URLSearchParams(fd).toString();
   async function sendLead(form,buildPayload){
     const fd=new FormData(form);
@@ -857,9 +860,9 @@
     const ok=(r)=>!!(r&&r.ok), no=()=>false;
     const [a,b]=await Promise.all([
       fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:enc(fd)}).then(ok,no),
-      fetch(GHL_HOOK,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(buildPayload(fd))}).then(ok,no)
+      fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(buildPayload(fd))}).then(ok,no)
     ]);
-    if(a||b){window.location.href="/thanks.html";return;}
+    if(a||b){await track(form.name==="newsletter"?"sign_up":"generate_lead",form.name==="newsletter"?{method:"newsletter"}:{form_name:"contact",lead_interest:fd.get("interest")||""});window.location.href="/thanks.html";return;}
     if(btn){btn.disabled=false;btn.textContent=label;}
     if(!err){err=document.createElement("p");err.className="form-err";err.setAttribute("role","alert");
       err.style.cssText="margin-top:12px;color:#b3261e;font-size:15px";form.appendChild(err);}

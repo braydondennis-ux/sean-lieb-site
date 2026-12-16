@@ -1,6 +1,9 @@
 [build]
   publish = "."
 
+[functions]
+  directory = "netlify/functions"
+
 # 301 the duplicate .html URLs to their clean canonical form so Google
 # stops filing them as "Alternate page with proper canonical tag".
 [[redirects]]
