@@ -19,12 +19,14 @@
 <meta property="og:title" content="Sean Lieb — Retail Leasing &amp; Investment Sales | LevRose CRE">
 <meta property="og:description" content="Partner at LevRose Commercial Real Estate. Retail leasing, tenant representation and investment sales across Greater Phoenix, Tucson and Arizona.">
 <meta property="og:url" content="https://www.seanlieb.com/">
-<meta property="og:image" content="https://www.seanlieb.com/assets/prop-goodyear.png">
+<meta property="og:image" content="https://www.seanlieb.com/assets/og-sean-lieb.jpg">
 <!-- Twitter -->
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sean Lieb — Retail Leasing &amp; Investment Sales | LevRose CRE">
 <meta name="twitter:description" content="Retail leasing, tenant representation and investment sales across Greater Phoenix, Tucson and Arizona.">
-<meta name="twitter:image" content="https://www.seanlieb.com/assets/prop-goodyear.png">
+<meta name="twitter:image" content="https://www.seanlieb.com/assets/og-sean-lieb.jpg">
 <!-- Structured data: Real Estate Agent -->
 <script type="application/ld+json">
 {
@@ -51,6 +53,7 @@
   ]
 }
 </script>
+<link rel="preload" as="image" href="assets/prop-cavecreek.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&family=Fira+Sans+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -106,20 +109,22 @@
   .nav-links a.cta{border:1px solid currentColor;padding:9px 18px;color:#fff}
   nav.scrolled .nav-links a.cta{color:var(--navy)}
   .nav-links a.cta:hover{background:var(--orange);border-color:var(--orange);color:#fff}
-  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer}
-  .burger span{width:26px;height:2px;background:#fff}
-  nav.scrolled .burger span{background:var(--ink)}
+  nav.scrolled .navtog{color:var(--ink)}
+
+  .navtog{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;flex-direction:column;gap:5px;color:#fff}
+  .navtog span{display:block;width:26px;height:2px;background:currentColor}
+  @media(max-width:920px){.navtog{display:flex}nav.open{background:#fff}nav.open .navtog{color:var(--ink,#2b3843)}nav.open .logo{color:var(--ink,#2b3843)}nav.open .nav-links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 24px rgba(20,30,40,.12);padding:6px 0 12px}nav.open .nav-links a{display:block;padding:14px 30px;color:var(--body,#5c6369);border:0}nav.open .nav-links a.cta{color:var(--orange,#e07b39)}}
 
   /* HERO with listings reel */
   .hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:#0e161d}
   .reel{position:absolute;inset:0;z-index:0}
   .reel .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:reel 36s infinite;will-change:opacity,transform}
-  .reel .slide:nth-child(1){background-image:url('assets/prop-cavecreek.png');animation-delay:0s}
-  .reel .slide:nth-child(2){background-image:url('assets/prop-goodyear.png');animation-delay:6s}
-  .reel .slide:nth-child(3){background-image:url('assets/prop-peoria.png');animation-delay:12s}
-  .reel .slide:nth-child(4){background-image:url('assets/prop-glendale.png');animation-delay:18s}
-  .reel .slide:nth-child(5){background-image:url('assets/prop-mesa.png');animation-delay:24s}
-  .reel .slide:nth-child(6){background-image:url('assets/prop-chandler.png');animation-delay:30s}
+  .reel .slide:nth-child(1){background-image:url('assets/prop-cavecreek.jpg');animation-delay:0s}
+  .reel .slide:nth-child(2){background-image:url('assets/prop-goodyear.jpg');animation-delay:6s}
+  .reel .slide:nth-child(3){background-image:url('assets/prop-peoria.jpg');animation-delay:12s}
+  .reel .slide:nth-child(4){background-image:url('assets/prop-glendale.jpg');animation-delay:18s}
+  .reel .slide:nth-child(5){background-image:url('assets/prop-mesa.jpg');animation-delay:24s}
+  .reel .slide:nth-child(6){background-image:url('assets/prop-chandler.jpg');animation-delay:30s}
   @keyframes reel{0%{opacity:0;transform:scale(1.06)}3%{opacity:1}15%{opacity:1}19%{opacity:0}100%{opacity:0;transform:scale(1.16)}}
   .hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,22,29,.9) 0%,rgba(14,22,29,.7) 45%,rgba(14,22,29,.35) 100%),linear-gradient(0deg,rgba(14,22,29,.85),transparent 45%)}
   .hero .wrap{position:relative;z-index:3;width:100%}
@@ -198,6 +203,20 @@
   .tile .cap .s{font-family:var(--cond);font-size:13px;color:rgba(255,255,255,.85);letter-spacing:.02em}
   .tile .pin{position:absolute;top:14px;right:14px;z-index:2;background:var(--orange);color:#fff;font-family:var(--cond);font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px}
   .lst-foot{margin-top:34px;text-align:center}
+  .lst-note{font-family:var(--cond);color:var(--muted);margin:6px 0 26px}
+  .lst-note a{color:var(--orange)}
+  .lgrid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .lcard{display:flex;flex-direction:column;gap:8px;padding:26px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;color:var(--body);transition:background .25s}
+  .lcard:hover{background:#f6f7f8}
+  .lcard .st{align-self:flex-start;background:var(--orange);color:#fff;font-family:var(--cond);font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px}
+  .lcard .st.lease{background:var(--navy)}
+  .lcard h3{font-size:20px;line-height:1.2;margin:6px 0 0;color:var(--ink)}
+  .lcard .ad{font-family:var(--cond);color:var(--muted);font-size:14px}
+  .lcard .sp{font-size:14px}
+  .lcard .pr{font-family:var(--disp);font-weight:700;color:var(--ink);font-size:18px;margin-top:auto;padding-top:10px}
+  .lcard .go{font-family:var(--cond);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+  @media(max-width:1100px){.lgrid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.lgrid{grid-template-columns:1fr}}
 
   /* SPECIALTIES */
   .spec{background:var(--bg-2)}
@@ -332,7 +351,7 @@
   .reveal.in{opacity:1;transform:none}
 
   @media(max-width:920px){
-    .nav-links{display:none}.burger{display:flex}
+    .nav-links{display:none}
     .hero-ring{display:none}.dots{display:none}
     .stats .wrap{grid-template-columns:1fr 1fr}
     .stat:nth-child(2n){border-right:none}
@@ -353,7 +372,7 @@
     <span class="mark">SL</span>
     <span class="lg">Sean Lieb<small>LEVROSE CRE</small></span>
   </a>
-  <div class="nav-links">
+  <div class="nav-links" id="navlinks">
     <a href="#about">About</a>
     <a href="#listings">Listings</a>
     <a href="#deals">Deals</a>
@@ -361,7 +380,7 @@
     <a href="#news">News</a>
     <a href="#contact" class="cta">Get in touch</a>
   </div>
-  <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  <button class="navtog" id="navtog" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
 </nav>
 
 <!-- HERO with listing reel -->
@@ -381,7 +400,7 @@
       <div class="hero-actions">
         <a href="#contact" class="btn btn-orange">Work with Sean</a>
         <a href="#listings" class="btn btn-ghost-l">View listings</a>
-        <span class="hero-rate"><span class="s">★★★★★</span><b>5.0</b> Google</span>
+        <span class="hero-rate"><span class="s">★★★★★</span><b>5.0</b> · 17 Google reviews</span>
       </div>
     </div>
   </div>
@@ -408,10 +427,10 @@
       <div class="about-photo reveal">
         <div class="disc"></div>
         <div class="badge"><div class="s">★★★★★</div><div class="v">5.0</div><div class="g">Google</div></div>
-        <img loading="lazy" src="assets/sean.png" alt="Sean Lieb, Partner at LevRose Commercial Real Estate">
+        <img loading="lazy" src="assets/sean.webp" width="600" height="658" alt="Sean Lieb, Partner at LevRose Commercial Real Estate">
       </div>
       <div class="about-copy reveal">
-        <div class="brokerage"><span class="lbl">Partner at</span><img loading="lazy" src="assets/levrose-logo.png" alt="LevRose Commercial Real Estate"></div>
+        <div class="brokerage"><span class="lbl">Partner at</span><img loading="lazy" src="assets/levrose-logo-sm.png" width="600" height="112" alt="LevRose Commercial Real Estate"></div>
         <span class="eyebrow">About Sean</span>
         <h2>Arizona retail, engineered for value.</h2>
         <p>Sean joined <b>LevRose in 2022</b> after building his career at SRS and Cushman &amp; Wakefield / DTZ. Today he represents landlords and tenants and closes investment sales throughout the Valley and Arizona's tertiary markets.</p>
@@ -464,22 +483,16 @@
       <div><span class="eyebrow">Featured Properties</span></div>
       <a href="https://www.crexi.com/profile/sean-lieb-seanli" target="_blank" rel="noopener" class="more">All listings on Crexi</a>
     </div>
-    <div class="feature reveal">
-      <div class="img"><img loading="lazy" src="assets/prop-goodyear.png" alt="Retail center on Litchfield Rd, Goodyear AZ"></div>
-      <div class="info">
-        <span class="tag">Goodyear, AZ · Retail</span>
-        <h3>Litchfield Rd Retail</h3>
-        <div class="addr">Big-box &amp; pad opportunities · 1380 N Litchfield Rd</div>
-        <a href="https://www.crexi.com/profile/sean-lieb-seanli" target="_blank" rel="noopener" class="more">Read more</a>
-      </div>
-    </div>
-    <div class="gal reveal">
-      <div class="tile"><span class="pin">Retail</span><img loading="lazy" src="assets/prop-cavecreek.png" alt="Cave Creek Rd retail, Phoenix AZ"><div class="cap"><div class="c">Phoenix, AZ</div><div class="s">Cave Creek Rd · Anchored center</div></div></div>
-      <div class="tile"><span class="pin">Retail</span><img loading="lazy" src="assets/prop-peoria.png" alt="Anchored retail on 91st Ave, Peoria AZ"><div class="cap"><div class="c">Peoria, AZ</div><div class="s">91st Ave · Anchored retail</div></div></div>
-      <div class="tile"><span class="pin">Retail</span><img loading="lazy" src="assets/prop-chandler.png" alt="Retail strip on Chandler Blvd, Phoenix AZ"><div class="cap"><div class="c">Phoenix, AZ</div><div class="s">Chandler Blvd · Multi-tenant</div></div></div>
-      <div class="tile"><span class="pin">Retail</span><img loading="lazy" src="assets/prop-glendale.png" alt="Cactus Rd retail, Glendale AZ"><div class="cap"><div class="c">Glendale, AZ</div><div class="s">Cactus Rd · Multi-tenant</div></div></div>
-      <div class="tile"><span class="pin">Retail</span><img loading="lazy" src="assets/prop-mesa.png" alt="Baseline Rd retail, Mesa AZ"><div class="cap"><div class="c">Mesa, AZ</div><div class="s">Baseline Rd · Strip center</div></div></div>
-      <div class="tile"><span class="pin">Retail</span><img loading="lazy" src="assets/prop-goodyear.png" alt="Litchfield Rd retail, Goodyear AZ"><div class="cap"><div class="c">Goodyear, AZ</div><div class="s">Litchfield Rd · Big-box &amp; pads</div></div></div>
+    <p class="lst-note">Active listings as of December 2026. For current availability, flyers and offering memorandums, see Crexi or <a href="#contact">ask Sean</a>.</p>
+    <div class="lgrid reveal">
+      <a class="lcard" href="https://www.crexi.com/properties/2716924/arizona-centria-single-tenant-nnn-investment-sale" target="_blank" rel="noopener"><span class="st">For sale</span><h3>Centria Single-Tenant NNN</h3><div class="ad">8320 W Mariners Way, Peoria, AZ 85381</div><div class="sp">Retail · 11,638 SF · 6.00% cap</div><div class="pr">$6,833,333</div><span class="go">View on Crexi</span></a>
+      <a class="lcard" href="https://www.crexi.com/properties/2418514/arizona-former-la-fitness" target="_blank" rel="noopener"><span class="st">Sale or lease</span><h3>Former LA Fitness</h3><div class="ad">8160 N 91st Ave, Peoria, AZ 85345</div><div class="sp">Single-tenant retail · 25,000 SF · 6.98% cap</div><div class="pr">$9,700,000 · or $32/SF/yr</div><span class="go">View on Crexi</span></a>
+      <a class="lcard" href="https://www.crexi.com/properties/1023717/arizona-restaurant-drive-thru-pad" target="_blank" rel="noopener"><span class="st">For sale</span><h3>Restaurant Drive-Thru Pad</h3><div class="ad">3239 E Indian School Rd, Phoenix, AZ 85018</div><div class="sp">Retail · 2,436 SF</div><div class="pr">$1,900,000</div><span class="go">View on Crexi</span></a>
+      <a class="lcard" href="https://www.crexi.com/properties/1723639/arizona-1534-w-camelback-rd" target="_blank" rel="noopener"><span class="st">For sale</span><h3>1534 W Camelback Rd</h3><div class="ad">1534 W Camelback Rd, Phoenix, AZ 85015</div><div class="sp">Retail · 4,122 SF</div><div class="pr">$2,350,000</div><span class="go">View on Crexi</span></a>
+      <a class="lcard" href="https://www.crexi.com/properties/2333660/arizona-1708-1716-e-mcdowell-rd" target="_blank" rel="noopener"><span class="st">For sale</span><h3>1708–1716 E McDowell Rd</h3><div class="ad">1708 E McDowell Rd, Phoenix, AZ 85006</div><div class="sp">Retail · 6,126 SF</div><div class="pr">Price on request</div><span class="go">View on Crexi</span></a>
+      <a class="lcard" href="https://www.crexi.com/properties/1902988/arizona-paradise-gateway-land-at-arizona-boardwalk" target="_blank" rel="noopener"><span class="st">For sale</span><h3>Paradise Gateway Land at Arizona Boardwalk</h3><div class="ad">8450 N Dobson Rd, Scottsdale, AZ 85256</div><div class="sp">Land · 48 acres</div><div class="pr">Price on request</div><span class="go">View on Crexi</span></a>
+      <a class="lcard" href="https://www.crexi.com/lease/properties/1172524/arizona-hayden-plaza" target="_blank" rel="noopener"><span class="st lease">For lease</span><h3>Hayden Plaza Pad</h3><div class="ad">12228 N Cave Creek Rd, Phoenix, AZ 85022</div><div class="sp">Drive-thru opportunity · ±2,700 SF</div><div class="pr">Rate on request</div><span class="go">View on Crexi</span></a>
+      <a class="lcard" href="https://www.crexi.com/lease/properties/1223460/arizona-shops-at-tuscano" target="_blank" rel="noopener"><span class="st lease">For lease</span><h3>Shops at Tuscano</h3><div class="ad">7435 W Lower Buckeye Rd, Phoenix, AZ 85043</div><div class="sp">Last space available · 1,131 SF</div><div class="pr">Rate on request</div><span class="go">View on Crexi</span></a>
     </div>
     <div class="lst-foot reveal"><a href="https://www.crexi.com/profile/sean-lieb-seanli" target="_blank" rel="noopener" class="btn btn-ghost">View all properties</a></div>
   </div>
@@ -491,7 +504,7 @@
     <div class="reveal"><span class="eyebrow">What Sean Does</span><h2 class="sec-head" style="margin-top:16px">Both sides of the deal.</h2></div>
     <div class="spec-grid reveal">
       <div class="spec-card"><div class="no">01 — LANDLORD REP</div><h3>Landlord Representation</h3><p>Valuation, positioning and lease negotiation that maximize a property's income and long-term value.</p></div>
-      <div class="spec-card"><div class="no">02 — TENANT REP</div><h3>Tenant Representation</h3><p>Site selection and lease strategy for national, regional and franchise retailers expanding across Arizona.</p></div>
+      <div class="spec-card"><div class="no">02 — TENANT REP</div><h3>Tenant Representation</h3><p>Site selection and lease strategy for national, regional and franchise retailers expanding across Arizona.</p><a class="more" href="/tenant-representation" style="margin-top:14px">How it works</a></div>
       <div class="spec-card"><div class="no">03 — INVESTMENT</div><h3>Investment Sales</h3><p>Acquisitions and dispositions of retail, single-tenant net-leased and value-add assets — sourced to closed.</p></div>
     </div>
   </div>
@@ -541,8 +554,8 @@
       <a href="/blog/" class="more">All articles</a>
     </div>
     <div class="ins-grid reveal">
-      <a class="post" href="blog/arizona-anchor-backfill.html">
-        <div class="ph"><img loading="lazy" src="assets/hero-arizona-anchor-backfill.jpg" alt="Anchor Backfill: Arizona&#x27;s Best Big-Box Deals Right Now"></div>
+      <a class="post" href="/blog/arizona-anchor-backfill">
+        <div class="ph"><img loading="lazy" src="assets/hero-arizona-anchor-backfill.jpg" width="1600" height="1211" alt="Anchor Backfill: Arizona&#x27;s Best Big-Box Deals Right Now"></div>
         <div class="pb">
           <span class="cat">Investment</span>
           <h3>Anchor Backfill: Arizona&#x27;s Best Big-Box Deals Right Now</h3>
@@ -551,8 +564,8 @@
           <span class="more">Read more</span>
         </div>
       </a>
-<a class="post" href="blog/arizona-qsr-net-lease.html">
-        <div class="ph"><img loading="lazy" src="assets/hero-arizona-qsr-net-lease.jpg" alt="Drive-Thru QSR: Why Net-Lease Buyers Keep Circling Arizona"></div>
+<a class="post" href="/blog/arizona-qsr-net-lease">
+        <div class="ph"><img loading="lazy" src="assets/hero-arizona-qsr-net-lease.jpg" width="1600" height="1066" alt="Drive-Thru QSR: Why Net-Lease Buyers Keep Circling Arizona"></div>
         <div class="pb">
           <span class="cat">Investment</span>
           <h3>Drive-Thru QSR: Why Net-Lease Buyers Keep Circling Arizona</h3>
@@ -561,8 +574,8 @@
           <span class="more">Read more</span>
         </div>
       </a>
-<a class="post" href="blog/arizona-ios.html">
-        <div class="ph"><img loading="lazy" src="assets/hero-arizona-ios.jpg" alt="Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play"></div>
+<a class="post" href="/blog/arizona-ios">
+        <div class="ph"><img loading="lazy" src="assets/hero-arizona-ios.jpg" width="1600" height="1069" alt="Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play"></div>
         <div class="pb">
           <span class="cat">Investment</span>
           <h3>Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play</h3>
@@ -593,7 +606,7 @@
     <div class="press-strip reveal">
       <a class="press-item" href="https://azbigmedia.com/business/az-big-spotlight-enterprise-bank-newmark-levrose-srs/" target="_blank" rel="noopener">
         <span class="src">AZ Big Media · Mar 2025</span>
-        <span class="hl">LevRose Commercial Real Estate Names 2 New Partners</span>
+        <span class="hl">AZ Big Spotlight: Enterprise Bank, Newmark, LevRose, SRS</span>
         <span class="ext">Read article</span>
       </a>
       <a class="press-item" href="https://www.prnewswire.com/news-releases/levrose-commercial-real-estate-names-two-new-partners-in-expansion-move-302378202.html" target="_blank" rel="noopener">
@@ -632,7 +645,7 @@
         <span class="ext">Read release</span>
       </a>
     </div>
-    <p class="news-line reveal">More LevRose coverage lives on the firm's <a href="https://levrose.com/category/news/" target="_blank" rel="noopener" style="color:var(--orange)">news page</a>. New coverage of Sean's deals will be added here as it publishes.</p>
+    <p class="news-line reveal">More LevRose coverage lives on the firm's <a href="https://www.levrose.com/blog" target="_blank" rel="noopener" style="color:var(--orange)">news page</a>. New coverage of Sean's deals will be added here as it publishes.</p>
 
     <div class="reveal" style="margin-top:64px">
       <span class="eyebrow">Retail Watch</span>
@@ -682,7 +695,7 @@
     <div class="stars">★★★★★</div>
     <div class="src">Google Rating</div>
     <h2>A perfect score, earned deal by deal.</h2>
-    <p>Sean's Google Business profile carries a flawless 5.0 — a reflection of the responsiveness, market knowledge and results his clients experience.</p>
+    <p>Sean's Google Business profile carries a flawless 5.0 across 17 reviews — a reflection of the responsiveness, market knowledge and results his clients experience.</p>
     <a class="btn btn-orange" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Sean+Lieb+-+LevRose+Commercial+Real+Estate/@33.5006575,-111.9215814,17z/data=!4m6!3m5!1s0x872b0b4afbaf2357:0x3d9da6d7be279368!8m2!3d33.5006575!4d-111.9215814!16s%2Fg%2F11t2rnrfrj">Read on Google</a>
   </div>
 </section>
@@ -706,7 +719,7 @@
       </div>
       <div class="faq-item">
         <h3>How experienced is Sean Lieb?</h3>
-        <p>Over a decade in Arizona retail, with more than $100 million in client transaction revenue and over $60 million in value created. He is a Partner at LevRose Commercial Real Estate / TCN Worldwide and is rated 5.0 on Google.</p>
+        <p>Over a decade in Arizona retail, with more than $100 million in client transaction revenue and over $60 million in value created. He is a Partner at LevRose Commercial Real Estate / TCN Worldwide and is rated 5.0 across 17 Google reviews.</p>
       </div>
       <div class="faq-item">
         <h3>How do I get a retail property valuation or lease analysis?</h3>
@@ -723,7 +736,7 @@
     { "@type": "Question", "name": "What does Sean Lieb specialize in?", "acceptedAnswer": { "@type": "Answer", "text": "Sean is a retail commercial real estate specialist — handling landlord and tenant representation plus investment sales, including shopping centers and single-tenant net-lease assets, across Arizona." } },
     { "@type": "Question", "name": "What areas does Sean Lieb serve?", "acceptedAnswer": { "@type": "Answer", "text": "Greater Phoenix, Scottsdale, Tucson, and Arizona's tertiary markets. His office is at 4414 N Civic Center Plaza, Ste 201, Scottsdale, AZ 85251." } },
     { "@type": "Question", "name": "Does Sean represent both landlords and tenants?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Sean represents property owners on leasing, valuation and dispositions, and represents national, regional and local retailers on site selection and lease negotiation, as well as buyers and sellers on investment sales." } },
-    { "@type": "Question", "name": "How experienced is Sean Lieb?", "acceptedAnswer": { "@type": "Answer", "text": "Over a decade in Arizona retail, with more than $100 million in client transaction revenue and over $60 million in value created. He is a Partner at LevRose Commercial Real Estate / TCN Worldwide and is rated 5.0 on Google." } },
+    { "@type": "Question", "name": "How experienced is Sean Lieb?", "acceptedAnswer": { "@type": "Answer", "text": "Over a decade in Arizona retail, with more than $100 million in client transaction revenue and over $60 million in value created. He is a Partner at LevRose Commercial Real Estate / TCN Worldwide and is rated 5.0 across 17 Google reviews." } },
     { "@type": "Question", "name": "How do I get a retail property valuation or lease analysis?", "acceptedAnswer": { "@type": "Answer", "text": "Reach out through the contact form or call 602.491.9295 and Sean will follow up to discuss your property, site search, or acquisition." } }
   ]
 }
@@ -776,7 +789,7 @@
       </div>
       <div class="reveal">
         <div class="ccard">
-          <div class="ph"><img loading="lazy" src="assets/sean.png" alt="Sean Lieb"></div>
+          <div class="ph"><img loading="lazy" src="assets/sean.webp" width="600" height="658" alt="Sean Lieb"></div>
           <div class="cb">
             <h3>Sean Lieb</h3>
             <div class="rl">Partner · LevRose CRE</div>
@@ -800,7 +813,7 @@
     </div>
     <div class="foot-broker">
       <span class="lbl">Sean Lieb is a Partner at</span>
-      <span class="pill"><img loading="lazy" src="assets/levrose-logo.png" alt="LevRose Commercial Real Estate — TCN Worldwide"></span>
+      <span class="pill"><img loading="lazy" src="assets/levrose-logo-sm.png" width="600" height="112" alt="LevRose Commercial Real Estate — TCN Worldwide"></span>
     </div>
     <div class="foot-bot">
       <span>© 2026 Sean Lieb · LevRose Commercial Real Estate · Scottsdale, AZ · 602.491.9295</span>
@@ -812,7 +825,6 @@
 <script>
   const nav=document.getElementById('nav');
   addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40));
-  document.getElementById('burger').addEventListener('click',()=>document.getElementById('contact').scrollIntoView({behavior:'smooth'}));
   const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
@@ -821,13 +833,22 @@
   const enc=(fd)=>new URLSearchParams(fd).toString();
   async function sendLead(form,buildPayload){
     const fd=new FormData(form);
-    const hp=form.getAttribute("netlify-honeypot");
-    if(hp&&fd.get(hp)) return; // honeypot filled → bot, silently drop
-    const toNetlify=fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:enc(fd)}).catch(()=>{});
-    const toGHL=fetch(GHL_HOOK,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(buildPayload(fd))}).catch(()=>{});
-    const btn=form.querySelector("button[type=submit]"); if(btn){btn.disabled=true;btn.textContent="Sending…";}
-    await Promise.allSettled([toNetlify,toGHL]);
-    window.location.href="/thanks.html";
+    const hp=form.querySelector('.hp input');
+    if(hp&&hp.value){window.location.href="/thanks.html";return;} // honeypot filled -> bot, drop quietly
+    const btn=form.querySelector("button[type=submit]"), label=btn?btn.textContent:"";
+    if(btn){btn.disabled=true;btn.textContent="Sending…";}
+    let err=form.querySelector(".form-err"); if(err) err.hidden=true;
+    const ok=(r)=>!!(r&&r.ok), no=()=>false;
+    const [a,b]=await Promise.all([
+      fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:enc(fd)}).then(ok,no),
+      fetch(GHL_HOOK,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(buildPayload(fd))}).then(ok,no)
+    ]);
+    if(a||b){window.location.href="/thanks.html";return;}
+    if(btn){btn.disabled=false;btn.textContent=label;}
+    if(!err){err=document.createElement("p");err.className="form-err";err.setAttribute("role","alert");
+      err.style.cssText="margin-top:12px;color:#b3261e;font-size:15px";form.appendChild(err);}
+    err.innerHTML='Sorry, that didn\u2019t go through. Please call <a href="tel:+16024919295">602.491.9295</a> or email <a href="mailto:slieb@levrose.com">slieb@levrose.com</a>.';
+    err.hidden=false;
   }
   const _cf=document.querySelector('form[name="contact"]');
   if(_cf) _cf.addEventListener("submit",(e)=>{e.preventDefault();sendLead(_cf,(fd)=>{
@@ -839,5 +860,6 @@
   if(_nl) _nl.addEventListener("submit",(e)=>{e.preventDefault();sendLead(_nl,(fd)=>(
     {email:fd.get("email")||"",interest:"Newsletter subscriber",source:"seanlieb.com newsletter"}));});
 </script>
+<script>(function(){var n=document.querySelector('nav'),b=document.getElementById('navtog');if(!n||!b)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){set(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 </body>
 </html>

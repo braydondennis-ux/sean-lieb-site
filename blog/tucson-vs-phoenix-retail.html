@@ -7,11 +7,11 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4DZEG188YF');</script>
 <title>Tucson vs. Phoenix: Two Arizona Retail Playbooks — Sean Lieb</title>
 <meta name="description" content="Greater Phoenix and Tucson are both strong retail markets — but they don't play the same game. A comparison from Sean Lieb, LevRose CRE.">
-<link rel="canonical" href="https://www.seanlieb.com/blog/tucson-vs-phoenix-retail.html">
+<link rel="canonical" href="https://www.seanlieb.com/blog/tucson-vs-phoenix-retail">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Tucson vs. Phoenix: Two Arizona Retail Playbooks">
 <meta property="og:description" content="Both markets are healthy, but they reward very different strategies. Don't import one playbook into the other.">
-<meta property="og:url" content="https://www.seanlieb.com/blog/tucson-vs-phoenix-retail.html">
+<meta property="og:url" content="https://www.seanlieb.com/blog/tucson-vs-phoenix-retail">
 <meta property="og:image" content="https://www.seanlieb.com/assets/hero-tucson.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.seanlieb.com/assets/hero-tucson.jpg">
@@ -68,20 +68,25 @@
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .foot a:hover{color:var(--orange)}
   @media(max-width:900px){.nav-links{display:none}}
+
+  .navtog{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;flex-direction:column;gap:5px;color:var(--ink,#2b3843)}
+  .navtog span{display:block;width:26px;height:2px;background:currentColor}
+  @media(max-width:900px){.navtog{display:flex}nav.open{background:#fff}nav.open .navtog{color:var(--ink,#2b3843)}nav.open .logo{color:var(--ink,#2b3843)}nav.open .nav-links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 24px rgba(20,30,40,.12);padding:6px 0 12px}nav.open .nav-links a{display:block;padding:14px 30px;color:var(--body,#5c6369);border:0}nav.open .nav-links a.cta{color:var(--orange,#e07b39)}}
 </style>
 </head>
 <body>
 <nav>
-  <a class="logo" href="../index.html"><span class="mark">SL</span><span class="lg">Sean Lieb<small>LEVROSE CRE</small></span></a>
-  <div class="nav-links">
-    <a href="../index.html#about">About</a><a href="../index.html#listings">Listings</a>
-    <a href="../index.html#specialties">Specialties</a><a href="index.html">Insights</a>
-    <a href="../index.html#contact">Contact</a>
+  <a class="logo" href="/"><span class="mark">SL</span><span class="lg">Sean Lieb<small>LEVROSE CRE</small></span></a>
+  <div class="nav-links" id="navlinks">
+    <a href="/#about">About</a><a href="/#listings">Listings</a>
+    <a href="/#specialties">Specialties</a><a href="/blog/">Insights</a>
+    <a href="/#contact">Contact</a>
   </div>
+  <button class="navtog" id="navtog" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
 </nav>
 
 <header class="ahero">
-  <img src="../assets/hero-tucson.jpg" alt="Retail strip center in Mesa, Arizona">
+  <img fetchpriority="high" src="../assets/hero-tucson.jpg" alt="Enclosed shopping mall interior">
   <div class="wrap"><div class="inner">
     <span class="cat">Market Report</span>
     <h1>Tucson vs. Phoenix: Two Arizona Retail Playbooks</h1>
@@ -117,7 +122,7 @@
 </article>
 
 <div class="author">
-  <img src="../assets/sean.png" alt="Sean Lieb">
+  <img loading="lazy" src="../assets/sean.webp" width="600" height="658" alt="Sean Lieb">
   <div>
     <div class="an">Sean Lieb</div>
     <div class="ar">Partner · LevRose CRE</div>
@@ -128,14 +133,15 @@
 <div class="ctaband">
   <h2>Phoenix, Tucson — or both?</h2>
   <p>Get a strategy matched to the market you're actually in.</p>
-  <a class="btn" href="../index.html#contact">Work with Sean</a>
+  <a class="btn" href="/#contact">Work with Sean</a>
 </div>
 
-<div class="backwrap"><a class="more back" href="index.html">Back to Insights</a></div>
+<div class="backwrap"><a class="more back" href="/blog/">Back to Insights</a></div>
 
 <footer style="margin-top:44px"><div class="wrap foot">
   <span>© 2026 Sean Lieb · LevRose Commercial Real Estate · 602.491.9295</span>
-  <span><a href="../index.html">Home</a> · <a href="../index.html#contact">Contact</a></span>
+  <span><a href="/">Home</a> · <a href="/#contact">Contact</a></span>
 </div></footer>
+<script>(function(){var n=document.querySelector('nav'),b=document.getElementById('navtog');if(!n||!b)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){set(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 </body>
 </html>

@@ -52,18 +52,23 @@
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .foot a:hover{color:var(--orange)}
   @media(max-width:900px){.grid{grid-template-columns:1fr}.nav-links{display:none}}
+
+  .navtog{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;flex-direction:column;gap:5px;color:var(--ink,#2b3843)}
+  .navtog span{display:block;width:26px;height:2px;background:currentColor}
+  @media(max-width:900px){.navtog{display:flex}nav.open{background:#fff}nav.open .navtog{color:var(--ink,#2b3843)}nav.open .logo{color:var(--ink,#2b3843)}nav.open .nav-links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 24px rgba(20,30,40,.12);padding:6px 0 12px}nav.open .nav-links a{display:block;padding:14px 30px;color:var(--body,#5c6369);border:0}nav.open .nav-links a.cta{color:var(--orange,#e07b39)}}
 </style>
 </head>
 <body>
 <nav>
   <a class="logo" href="/"><span class="mark">SL</span><span class="lg">Sean Lieb<small>LEVROSE CRE</small></span></a>
-  <div class="nav-links">
+  <div class="nav-links" id="navlinks">
     <a href="/#about">About</a>
     <a href="/#listings">Listings</a>
     <a href="/#specialties">Specialties</a>
     <a href="/blog/">Insights</a>
     <a href="/#contact">Contact</a>
   </div>
+  <button class="navtog" id="navtog" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
 </nav>
 
 <header class="head">
@@ -76,128 +81,128 @@
 
 <div class="wrap">
   <div class="grid">
-    <a class="post" href="arizona-anchor-backfill.html">
+    <a class="post" href="/blog/arizona-anchor-backfill">
       <div class="ph"><img src="../assets/hero-arizona-anchor-backfill.jpg" alt="Anchor Backfill: Arizona&#x27;s Best Big-Box Deals Right Now"></div>
       <div class="pb"><span class="cat">Investment</span><h3>Anchor Backfill: Arizona&#x27;s Best Big-Box Deals Right Now</h3>
       <p class="ex">Empty big boxes across metro Phoenix aren&#x27;t dead weight — they&#x27;re the most underpriced opportunity in Arizona retail right now, if you know how to reposition them.</p>
       <div class="meta">Oct 7, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="arizona-qsr-net-lease.html">
+    <a class="post" href="/blog/arizona-qsr-net-lease">
       <div class="ph"><img src="../assets/hero-arizona-qsr-net-lease.jpg" alt="Drive-Thru QSR: Why Net-Lease Buyers Keep Circling Arizona"></div>
       <div class="pb"><span class="cat">Investment</span><h3>Drive-Thru QSR: Why Net-Lease Buyers Keep Circling Arizona</h3>
       <p class="ex">Drive-thru QSR net-lease deals remain some of the most fought-over paper in Arizona retail. Here&#x27;s why the demand isn&#x27;t slowing down.</p>
       <div class="meta">Oct 5, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="arizona-ios.html">
+    <a class="post" href="/blog/arizona-ios">
       <div class="ph"><img src="../assets/hero-arizona-ios.jpg" alt="Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play"></div>
       <div class="pb"><span class="cat">Investment</span><h3>Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play</h3>
       <p class="ex">Fenced yards and trailer lots aren&#x27;t glamorous, but in Arizona they&#x27;re quietly outperforming on cash flow. Here&#x27;s why IOS deserves a second look.</p>
       <div class="meta">Oct 2, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="buckeye-retail.html">
+    <a class="post" href="/blog/buckeye-retail">
       <div class="ph"><img src="../assets/hero-buckeye-retail.jpg" alt="Buckeye Retail: Underwriting the West Valley&#x27;s Frontier"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Buckeye Retail: Underwriting the West Valley&#x27;s Frontier</h3>
       <p class="ex">Buckeye&#x27;s rooftop growth is real, but retail underwriting demands discipline—here&#x27;s how I evaluate sites, timing, and tenant fit in this frontier submarket.</p>
       <div class="meta">Sep 30, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="surprise-retail.html">
+    <a class="post" href="/blog/surprise-retail">
       <div class="ph"><img src="../assets/hero-surprise-retail.jpg" alt="Surprise Retail: The West Valley&#x27;s Next Rooftop Story"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Surprise Retail: The West Valley&#x27;s Next Rooftop Story</h3>
       <p class="ex">As Surprise&#x27;s population keeps climbing, retail supply hasn&#x27;t kept pace — creating one of the West Valley&#x27;s more interesting landlord-favorable stories.</p>
       <div class="meta">Sep 25, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="queen-creek-retail.html">
+    <a class="post" href="/blog/queen-creek-retail">
       <div class="ph"><img src="../assets/hero-queen-creek-retail.jpg" alt="Queen Creek Retail: Chasing Arizona&#x27;s Fastest-Growing Rooftops"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Queen Creek Retail: Chasing Arizona&#x27;s Fastest-Growing Rooftops</h3>
       <p class="ex">Queen Creek&#x27;s rooftop growth is outpacing retail supply — here&#x27;s what that imbalance means for landlords, tenants, and investors chasing this submarket.</p>
       <div class="meta">Sep 23, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="glendale-retail.html">
+    <a class="post" href="/blog/glendale-retail">
       <div class="ph"><img src="../assets/hero-glendale-retail.jpg" alt="Glendale Retail: Riding the Sports &amp; Entertainment Boom"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Glendale Retail: Riding the Sports &amp; Entertainment Boom</h3>
       <p class="ex">Glendale&#x27;s sports and entertainment core keeps pulling retail demand outward. Here&#x27;s what landlords, tenants, and investors should actually watch.</p>
       <div class="meta">Sep 21, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="mesa-retail.html">
+    <a class="post" href="/blog/mesa-retail">
       <div class="ph"><img src="../assets/hero-mesa-retail.jpg" alt="Mesa Retail: The East Valley&#x27;s Best-Kept Value Play"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Mesa Retail: The East Valley&#x27;s Best-Kept Value Play</h3>
       <p class="ex">Mesa&#x27;s retail corridors offer Scottsdale-adjacent fundamentals at a discount — here&#x27;s why owners, tenants and investors should be paying closer attention.</p>
       <div class="meta">Sep 18, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="tempe-retail.html">
+    <a class="post" href="/blog/tempe-retail">
       <div class="ph"><img src="../assets/hero-tempe-retail.jpg" alt="Tempe Retail: Where Student Density Meets Transit-Oriented Growth"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Tempe Retail: Where Student Density Meets Transit-Oriented Growth</h3>
       <p class="ex">ASU&#x27;s density and the Valley Metro line are turning Tempe into Arizona&#x27;s most walkable retail lab — here&#x27;s what landlords and tenants need to understand.</p>
       <div class="meta">Sep 16, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="scottsdale-retail.html">
+    <a class="post" href="/blog/scottsdale-retail">
       <div class="ph"><img src="../assets/hero-scottsdale-retail.jpg" alt="Scottsdale Retail: Where Luxury Tenants Are Betting Next"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Scottsdale Retail: Where Luxury Tenants Are Betting Next</h3>
       <p class="ex">Luxury retailers are pushing past Fashion Square&#x27;s walls into Old Town and North Scottsdale. Here&#x27;s where I&#x27;m seeing the smart money move.</p>
       <div class="meta">Sep 15, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="peoria-retail-growth-corridor.html">
-      <div class="ph"><img src="../assets/prop-peoria.png" alt="Peoria Arizona retail corridor"></div>
+    <a class="post" href="/blog/peoria-retail-growth-corridor">
+      <div class="ph"><img src="../assets/prop-peoria.jpg" alt="Peoria Arizona retail corridor"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Peoria: The Northwest Valley's Next Retail Growth Corridor</h3>
       <p class="ex">Between TSMC-driven job growth, aggressive city land positioning and a wave of new mixed-use projects, Peoria is emerging as one of the Valley's most interesting retail submarkets.</p>
       <div class="meta">Sep 11, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="chandler-retail-submarket.html">
-      <div class="ph"><img src="../assets/prop-chandler.png" alt="Chandler Arizona retail corridor"></div>
+    <a class="post" href="/blog/chandler-retail-submarket">
+      <div class="ph"><img src="../assets/prop-chandler.jpg" alt="Chandler Arizona retail corridor"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Chandler Retail: Inside the East Valley's Hottest Submarket</h3>
       <p class="ex">High-wage employers, a reinventing Chandler Fashion Center and briskly-trading grocery-anchored centers make Chandler the East Valley's most competitive retail submarket.</p>
       <div class="meta">Sep 7, 2026 · 6 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="gilbert-retail-submarket.html">
+    <a class="post" href="/blog/gilbert-retail-submarket">
       <div class="ph"><img src="../assets/hero-gilbert.jpg" alt="Gilbert Arizona retail development"></div>
       <div class="pb"><span class="cat">Submarket Profile</span><h3>Gilbert Retail: Inside Arizona's Hottest Suburban Submarket</h3>
       <p class="ex">Grocery anchors, national brands and a wave of mixed-use construction are turning Gilbert into the East Valley's most competitive retail submarket.</p>
       <div class="meta">Sep 4, 2026 · 6 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="medical-retail-arizona.html">
-      <div class="ph"><img src="../assets/prop-mesa.png" alt="Medical retail in Arizona strip centers"></div>
+    <a class="post" href="/blog/medical-retail-arizona">
+      <div class="ph"><img src="../assets/prop-mesa.jpg" alt="Medical retail in Arizona strip centers"></div>
       <div class="pb"><span class="cat">Leasing</span><h3>Medical Retail: The Tenant Quietly Reshaping Arizona Strip Centers</h3>
       <p class="ex">Urgent care, dental, med spas and physical therapy are backfilling Valley strip centers with strong credit and long leases — here's why it matters.</p>
       <div class="meta">Aug 26, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="grocery-anchored-centers.html">
-      <div class="ph"><img src="../assets/prop-cavecreek.png" alt="Grocery-anchored retail center"></div>
+    <a class="post" href="/blog/grocery-anchored-centers">
+      <div class="ph"><img src="../assets/prop-cavecreek.jpg" alt="Grocery-anchored retail center"></div>
       <div class="pb"><span class="cat">Investment</span><h3>Why Grocery-Anchored Centers Anchor Phoenix Retail</h3>
       <p class="ex">Cycle after cycle, grocery-anchored centers are the most durable income in retail — and Greater Phoenix keeps proving it.</p>
       <div class="meta">Aug 11, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="phoenix-retail-2026.html">
+    <a class="post" href="/blog/phoenix-retail-2026">
       <div class="ph"><img src="../assets/hero-phoenix-retail.jpg" alt="Phoenix retail market"></div>
       <div class="pb"><span class="cat">Market Report</span><h3>Why Phoenix Retail Is Outperforming in 2026</h3>
       <p class="ex">Population growth, limited new supply and resilient consumer demand keep Valley retail among the tightest markets in the country.</p>
       <div class="meta">Aug 4, 2026 · 5 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="landlord-vs-tenant-rep.html">
-      <div class="ph"><img src="../assets/hero-landlord-tenant.jpg" alt="Retail leasing"></div>
+    <a class="post" href="/blog/landlord-vs-tenant-rep">
+      <div class="ph"><img src="../assets/hero-landlord-tenant.jpg" alt="Office towers against a blue sky"></div>
       <div class="pb"><span class="cat">Leasing</span><h3>Landlord vs. Tenant Rep: What Moves the Needle</h3>
       <p class="ex">Both sides win on preparation. Here's how representation actually changes outcomes on a retail lease.</p>
       <div class="meta">Jul 21, 2026 · 6 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="net-lease-buyers-guide.html">
-      <div class="ph"><img src="../assets/prop-goodyear.png" alt="Net lease investment"></div>
+    <a class="post" href="/blog/net-lease-buyers-guide">
+      <div class="ph"><img src="../assets/prop-goodyear.jpg" alt="Net lease investment"></div>
       <div class="pb"><span class="cat">Investment</span><h3>A Buyer's Guide to Net-Lease Deals in Arizona</h3>
       <p class="ex">Single-tenant net-lease can be the most passive real estate you'll own — if you underwrite the right things.</p>
       <div class="meta">Jun 30, 2026 · 7 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="site-selection-101.html">
-      <div class="ph"><img src="../assets/hero-site-selection.jpg" alt="Retail site selection"></div>
+    <a class="post" href="/blog/site-selection-101">
+      <div class="ph"><img src="../assets/hero-site-selection.jpg" alt="Aerial view of a corner retail building and parking lot"></div>
       <div class="pb"><span class="cat">Tenant Rep</span><h3>Site Selection 101: How the Best Retailers Pick a Corner</h3>
       <p class="ex">Demographics, traffic, co-tenancy and visibility — the framework national retailers use to choose a location.</p>
       <div class="meta">Jun 12, 2026 · 6 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="1031-exchange-playbook.html">
-      <div class="ph"><img src="../assets/prop-glendale.png" alt="1031 exchange"></div>
+    <a class="post" href="/blog/1031-exchange-playbook">
+      <div class="ph"><img src="../assets/prop-glendale.jpg" alt="1031 exchange"></div>
       <div class="pb"><span class="cat">Investment</span><h3>The 1031 Exchange Playbook for Retail Investors</h3>
       <p class="ex">Defer taxes and trade up — the timeline, the rules, and the pitfalls that collapse an exchange.</p>
       <div class="meta">May 28, 2026 · 6 min read</div><span class="more">Read more</span></div>
     </a>
-    <a class="post" href="tucson-vs-phoenix-retail.html">
-      <div class="ph"><img src="../assets/hero-tucson.jpg" alt="Tucson vs Phoenix retail"></div>
+    <a class="post" href="/blog/tucson-vs-phoenix-retail">
+      <div class="ph"><img src="../assets/hero-tucson.jpg" alt="Enclosed shopping mall interior"></div>
       <div class="pb"><span class="cat">Market Report</span><h3>Tucson vs. Phoenix: Two Arizona Retail Playbooks</h3>
       <p class="ex">Both markets are healthy — but they reward very different strategies. Don't import one playbook into the other.</p>
       <div class="meta">May 9, 2026 · 5 min read</div><span class="more">Read more</span></div>
@@ -209,5 +214,6 @@
   <span>© 2026 Sean Lieb · LevRose Commercial Real Estate · 602.491.9295</span>
   <span><a href="/">Home</a> · <a href="/#contact">Contact</a></span>
 </div></footer>
+<script>(function(){var n=document.querySelector('nav'),b=document.getElementById('navtog');if(!n||!b)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){set(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 </body>
 </html>

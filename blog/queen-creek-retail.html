@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Queen Creek Retail: Chasing Arizona&#x27;s Fastest-Growing Rooftops — Sean Lieb</title>
 <meta name="description" content="Sean Lieb breaks down Queen Creek AZ retail growth, rooftops, and what landlords and tenants need to know about this booming Arizona submarket.">
-<link rel="canonical" href="https://www.seanlieb.com/blog/queen-creek-retail.html">
+<link rel="canonical" href="https://www.seanlieb.com/blog/queen-creek-retail">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Queen Creek Retail: Chasing Arizona&#x27;s Fastest-Growing Rooftops">
 <meta property="og:description" content="Sean Lieb breaks down Queen Creek AZ retail growth, rooftops, and what landlords and tenants need to know about this booming Arizona submarket.">
-<meta property="og:url" content="https://www.seanlieb.com/blog/queen-creek-retail.html">
+<meta property="og:url" content="https://www.seanlieb.com/blog/queen-creek-retail">
 <meta property="og:image" content="https://www.seanlieb.com/assets/hero-queen-creek-retail.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.seanlieb.com/assets/hero-queen-creek-retail.jpg">
@@ -41,7 +41,7 @@
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://www.seanlieb.com/blog/chandler-retail-submarket.html"
+    "@id": "https://www.seanlieb.com/blog/queen-creek-retail"
   }
 }
 </script>
@@ -92,20 +92,25 @@
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .foot a:hover{color:var(--orange)}
   @media(max-width:900px){.nav-links{display:none}}
+
+  .navtog{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;flex-direction:column;gap:5px;color:var(--ink,#2b3843)}
+  .navtog span{display:block;width:26px;height:2px;background:currentColor}
+  @media(max-width:900px){.navtog{display:flex}nav.open{background:#fff}nav.open .navtog{color:var(--ink,#2b3843)}nav.open .logo{color:var(--ink,#2b3843)}nav.open .nav-links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 24px rgba(20,30,40,.12);padding:6px 0 12px}nav.open .nav-links a{display:block;padding:14px 30px;color:var(--body,#5c6369);border:0}nav.open .nav-links a.cta{color:var(--orange,#e07b39)}}
 </style>
 </head>
 <body>
 <nav>
   <a class="logo" href="/"><span class="mark">SL</span><span class="lg">Sean Lieb<small>LEVROSE CRE</small></span></a>
-  <div class="nav-links">
+  <div class="nav-links" id="navlinks">
     <a href="/#about">About</a><a href="/#listings">Listings</a>
     <a href="/#specialties">Specialties</a><a href="/blog/">Insights</a>
     <a href="/#contact">Contact</a>
   </div>
+  <button class="navtog" id="navtog" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
 </nav>
 
 <header class="ahero">
-  <img src="../assets/hero-queen-creek-retail.jpg" alt="Queen Creek Arizona retail development">
+  <img fetchpriority="high" src="../assets/hero-queen-creek-retail.jpg" alt="Queen Creek Arizona retail development">
   <div class="wrap"><div class="inner">
     <span class="cat">Submarket Profile</span>
     <h1>Queen Creek Retail: Chasing Arizona&#x27;s Fastest-Growing Rooftops</h1>
@@ -150,7 +155,7 @@
 </article>
 
 <div class="author">
-  <img src="../assets/sean.png" alt="Sean Lieb">
+  <img loading="lazy" src="../assets/sean.webp" width="600" height="658" alt="Sean Lieb">
   <div>
     <div class="an">Sean Lieb</div>
     <div class="ar">Partner · LevRose CRE</div>
@@ -170,5 +175,6 @@
   <span>© 2026 Sean Lieb · LevRose Commercial Real Estate · 602.491.9295</span>
   <span><a href="/">Home</a> · <a href="/#contact">Contact</a></span>
 </div></footer>
+<script>(function(){var n=document.querySelector('nav'),b=document.getElementById('navtog');if(!n||!b)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){set(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 </body>
 </html>

@@ -7,11 +7,11 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4DZEG188YF');</script>
 <title>Landlord vs. Tenant Rep: What Moves the Needle — Sean Lieb</title>
 <meta name="description" content="How representation actually changes outcomes on a retail lease — from Sean Lieb, Partner at LevRose Commercial Real Estate.">
-<link rel="canonical" href="https://www.seanlieb.com/blog/landlord-vs-tenant-rep.html">
+<link rel="canonical" href="https://www.seanlieb.com/blog/landlord-vs-tenant-rep">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Landlord vs. Tenant Rep: What Moves the Needle">
 <meta property="og:description" content="Both sides win on preparation. How representation actually changes outcomes on a retail lease.">
-<meta property="og:url" content="https://www.seanlieb.com/blog/landlord-vs-tenant-rep.html">
+<meta property="og:url" content="https://www.seanlieb.com/blog/landlord-vs-tenant-rep">
 <meta property="og:image" content="https://www.seanlieb.com/assets/hero-landlord-tenant.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.seanlieb.com/assets/hero-landlord-tenant.jpg">
@@ -68,20 +68,25 @@
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .foot a:hover{color:var(--orange)}
   @media(max-width:900px){.nav-links{display:none}}
+
+  .navtog{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;flex-direction:column;gap:5px;color:var(--ink,#2b3843)}
+  .navtog span{display:block;width:26px;height:2px;background:currentColor}
+  @media(max-width:900px){.navtog{display:flex}nav.open{background:#fff}nav.open .navtog{color:var(--ink,#2b3843)}nav.open .logo{color:var(--ink,#2b3843)}nav.open .nav-links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 24px rgba(20,30,40,.12);padding:6px 0 12px}nav.open .nav-links a{display:block;padding:14px 30px;color:var(--body,#5c6369);border:0}nav.open .nav-links a.cta{color:var(--orange,#e07b39)}}
 </style>
 </head>
 <body>
 <nav>
-  <a class="logo" href="../index.html"><span class="mark">SL</span><span class="lg">Sean Lieb<small>LEVROSE CRE</small></span></a>
-  <div class="nav-links">
-    <a href="../index.html#about">About</a><a href="../index.html#listings">Listings</a>
-    <a href="../index.html#specialties">Specialties</a><a href="index.html">Insights</a>
-    <a href="../index.html#contact">Contact</a>
+  <a class="logo" href="/"><span class="mark">SL</span><span class="lg">Sean Lieb<small>LEVROSE CRE</small></span></a>
+  <div class="nav-links" id="navlinks">
+    <a href="/#about">About</a><a href="/#listings">Listings</a>
+    <a href="/#specialties">Specialties</a><a href="/blog/">Insights</a>
+    <a href="/#contact">Contact</a>
   </div>
+  <button class="navtog" id="navtog" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
 </nav>
 
 <header class="ahero">
-  <img src="../assets/hero-landlord-tenant.jpg" alt="Anchored retail center in Peoria, Arizona">
+  <img fetchpriority="high" src="../assets/hero-landlord-tenant.jpg" alt="Office towers against a blue sky">
   <div class="wrap"><div class="inner">
     <span class="cat">Leasing</span>
     <h1>Landlord vs. Tenant Rep: What Moves the Needle</h1>
@@ -122,7 +127,7 @@
 </article>
 
 <div class="author">
-  <img src="../assets/sean.png" alt="Sean Lieb">
+  <img loading="lazy" src="../assets/sean.webp" width="600" height="658" alt="Sean Lieb">
   <div>
     <div class="an">Sean Lieb</div>
     <div class="ar">Partner · LevRose CRE</div>
@@ -133,14 +138,15 @@
 <div class="ctaband">
   <h2>Leasing space — or filling it?</h2>
   <p>Get representation that thinks past the headline rent.</p>
-  <a class="btn" href="../index.html#contact">Work with Sean</a>
+  <a class="btn" href="/#contact">Work with Sean</a>
 </div>
 
-<div class="backwrap"><a class="more back" href="index.html">Back to Insights</a></div>
+<div class="backwrap"><a class="more back" href="/blog/">Back to Insights</a></div>
 
 <footer style="margin-top:44px"><div class="wrap foot">
   <span>© 2026 Sean Lieb · LevRose Commercial Real Estate · 602.491.9295</span>
-  <span><a href="../index.html">Home</a> · <a href="../index.html#contact">Contact</a></span>
+  <span><a href="/">Home</a> · <a href="/#contact">Contact</a></span>
 </div></footer>
+<script>(function(){var n=document.querySelector('nav'),b=document.getElementById('navtog');if(!n||!b)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){set(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 </body>
 </html>

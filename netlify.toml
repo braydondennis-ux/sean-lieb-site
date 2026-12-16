@@ -1,6 +1,155 @@
 [build]
   publish = "."
 
+# 301 the duplicate .html URLs to their clean canonical form so Google
+# stops filing them as "Alternate page with proper canonical tag".
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/index.html"
+  to = "/blog/"
+  status = 301
+  force = true
+
+
+[[redirects]]
+  from = "/tenant-representation.html"
+  to = "/tenant-representation"
+  status = 301
+  force = true
+
+# clean blog URLs: /blog/<slug>.html -> /blog/<slug> (canonical form since 2026-12-15).
+# Add a rule here for every new post.
+[[redirects]]
+  from = "/blog/1031-exchange-playbook.html"
+  to = "/blog/1031-exchange-playbook"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-anchor-backfill.html"
+  to = "/blog/arizona-anchor-backfill"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-ios.html"
+  to = "/blog/arizona-ios"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/arizona-qsr-net-lease.html"
+  to = "/blog/arizona-qsr-net-lease"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/buckeye-retail.html"
+  to = "/blog/buckeye-retail"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/chandler-retail-submarket.html"
+  to = "/blog/chandler-retail-submarket"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/gilbert-retail-submarket.html"
+  to = "/blog/gilbert-retail-submarket"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/glendale-retail.html"
+  to = "/blog/glendale-retail"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/grocery-anchored-centers.html"
+  to = "/blog/grocery-anchored-centers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/landlord-vs-tenant-rep.html"
+  to = "/blog/landlord-vs-tenant-rep"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/medical-retail-arizona.html"
+  to = "/blog/medical-retail-arizona"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/mesa-retail.html"
+  to = "/blog/mesa-retail"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/net-lease-buyers-guide.html"
+  to = "/blog/net-lease-buyers-guide"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/peoria-retail-growth-corridor.html"
+  to = "/blog/peoria-retail-growth-corridor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/phoenix-retail-2026.html"
+  to = "/blog/phoenix-retail-2026"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/queen-creek-retail.html"
+  to = "/blog/queen-creek-retail"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/scottsdale-retail.html"
+  to = "/blog/scottsdale-retail"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/site-selection-101.html"
+  to = "/blog/site-selection-101"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/surprise-retail.html"
+  to = "/blog/surprise-retail"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tempe-retail.html"
+  to = "/blog/tempe-retail"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tucson-vs-phoenix-retail.html"
+  to = "/blog/tucson-vs-phoenix-retail"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

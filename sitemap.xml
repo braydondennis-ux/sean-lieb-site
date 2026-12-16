@@ -1,26 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.seanlieb.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.seanlieb.com/tenant-representation</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.seanlieb.com/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/arizona-anchor-backfill.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/arizona-qsr-net-lease.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/arizona-ios.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/buckeye-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/surprise-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/queen-creek-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/glendale-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/mesa-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/tempe-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/scottsdale-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/peoria-retail-growth-corridor.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/chandler-retail-submarket.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/gilbert-retail-submarket.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/medical-retail-arizona.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/grocery-anchored-centers.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/phoenix-retail-2026.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/landlord-vs-tenant-rep.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/net-lease-buyers-guide.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/site-selection-101.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/1031-exchange-playbook.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.seanlieb.com/blog/tucson-vs-phoenix-retail.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/arizona-anchor-backfill</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/arizona-qsr-net-lease</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/arizona-ios</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/buckeye-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/surprise-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/queen-creek-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/glendale-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/mesa-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/tempe-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/scottsdale-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/peoria-retail-growth-corridor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/chandler-retail-submarket</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/gilbert-retail-submarket</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/medical-retail-arizona</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/grocery-anchored-centers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/phoenix-retail-2026</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/landlord-vs-tenant-rep</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/net-lease-buyers-guide</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/site-selection-101</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/1031-exchange-playbook</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.seanlieb.com/blog/tucson-vs-phoenix-retail</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
