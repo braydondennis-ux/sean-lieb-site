@@ -17,6 +17,24 @@
 
 
 [[redirects]]
+  from = "/retail-space-for-lease-and-sale.html"
+  to = "/retail-space-for-lease-and-sale"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/landlord-representation.html"
+  to = "/landlord-representation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/investment-sales.html"
+  to = "/investment-sales"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/tenant-representation.html"
   to = "/tenant-representation"
   status = 301

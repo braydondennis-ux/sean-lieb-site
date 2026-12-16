@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&family=Fira+Sans+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#2b3843;--navy:#324659;--navy-d:#26333f;--body:#4f565c;--muted:#949aa1;--line:#e5e7e9;--bg:#fff;--bg-2:#f4f5f6;--orange:#ea4100;--steel:#7aabd9;--disp:'Fira Sans',sans-serif;--cond:'Fira Sans Condensed',sans-serif}
+  :root{--ink:#2b3843;--navy:#324659;--navy-d:#26333f;--body:#4f565c;--muted:#6b7178;--line:#e5e7e9;--bg:#fff;--bg-2:#f4f5f6;--orange:#d63b00;--steel:#7aabd9;--disp:'Fira Sans',sans-serif;--cond:'Fira Sans Condensed',sans-serif}
   *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--body);font-family:var(--cond);font-size:18px;line-height:1.78;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
@@ -47,6 +47,7 @@
   .article{max-width:760px;margin:0 auto;padding:66px 30px 20px}
   .article .lede{font-size:22px;line-height:1.6;color:var(--ink);font-weight:500;margin-bottom:30px}
   .article p{margin-bottom:22px}
+  .article p a,.article li a{text-decoration:underline}
   .article h2{font-size:26px;margin:40px 0 16px}
   .article ul{margin:0 0 24px 20px}
   .article li{margin-bottom:10px}
@@ -72,6 +73,17 @@
   .navtog{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;flex-direction:column;gap:5px;color:var(--ink,#2b3843)}
   .navtog span{display:block;width:26px;height:2px;background:currentColor}
   @media(max-width:900px){.navtog{display:flex}nav.open{background:#fff}nav.open .navtog{color:var(--ink,#2b3843)}nav.open .logo{color:var(--ink,#2b3843)}nav.open .nav-links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;box-shadow:0 14px 24px rgba(20,30,40,.12);padding:6px 0 12px}nav.open .nav-links a{display:block;padding:14px 30px;color:var(--body,#5c6369);border:0}nav.open .nav-links a.cta{color:var(--orange,#e07b39)}}
+
+  .related{max-width:760px;margin:44px auto 0;padding:0 30px}
+  .related h2{font-size:22px;margin-bottom:16px}
+  .rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .rel-grid a{display:block;border:1px solid var(--line);background:#fff;transition:border-color .25s}
+  .rel-grid a:hover{border-color:var(--orange)}
+  .rel-grid img{width:100%;aspect-ratio:3/2;object-fit:cover}
+  .rel-grid span{display:block;padding:12px 14px;font-family:var(--disp);font-weight:700;text-transform:uppercase;color:var(--ink);font-size:14px;line-height:1.25}
+  .rel-svc{margin-top:18px;font-family:var(--cond)}
+  .rel-svc a{color:var(--orange);font-weight:600}
+  @media(max-width:700px){.rel-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -86,7 +98,7 @@
 </nav>
 
 <header class="ahero">
-  <img fetchpriority="high" src="../assets/hero-site-selection.jpg" alt="Aerial view of a corner retail building and parking lot">
+  <img fetchpriority="high" src="../assets/hero-site-selection.jpg" alt="Aerial view of Chandler Fashion Center and its trade area in Chandler, Arizona">
   <div class="wrap"><div class="inner">
     <span class="cat">Tenant Rep</span>
     <h1>Site Selection 101: How the Best Retailers Pick a Corner</h1>
@@ -119,8 +131,14 @@
   <h2>Why representation pays off here</h2>
   <p>Most of the strongest locations never hit a listing site — they're leased quietly through relationships before a sign goes up. A tenant rep who knows the market brings you those looks early, pressure-tests each against your prototype, and negotiates the terms that protect the store as it ramps. That's the difference between chasing space and choosing it.</p>
 
-  <div class="note">General educational content, not a market forecast or investment advice. For help evaluating specific sites for your concept, let's connect.</div>
+  <div class="note">General educational content, not a market forecast or investment advice. For help evaluating specific sites for your concept, let's connect.<br><span style="font-size:12px">Cover photo: <a href="https://commons.wikimedia.org/wiki/File:231119-12_Chandler_Fashion_Center.jpg" target="_blank" rel="noopener">Hunter Trick</a> via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (resized).</span></div>
 </article>
+
+<section class="related">
+  <h2>Keep reading</h2>
+  <div class="rel-grid"><a href="/blog/arizona-anchor-backfill"><img loading="lazy" src="../assets/hero-arizona-anchor-backfill.jpg" alt=""><span>Anchor Backfill: Arizona&#x27;s Best Big-Box Deals Right Now</span></a><a href="/blog/arizona-qsr-net-lease"><img loading="lazy" src="../assets/hero-arizona-qsr-net-lease.jpg" alt=""><span>Drive-Thru QSR: Why Net-Lease Buyers Keep Circling Arizona</span></a><a href="/blog/arizona-ios"><img loading="lazy" src="../assets/hero-arizona-ios.jpg" alt=""><span>Industrial Outdoor Storage: Arizona&#x27;s Quiet Cash-Flow Play</span></a></div>
+  <p class="rel-svc">Working on a deal? <a href="/tenant-representation">Tenant representation</a> · <a href="/retail-space-for-lease-and-sale">Current listings</a> · <a href="/#contact">Contact Sean</a></p>
+</section>
 
 <div class="author">
   <img loading="lazy" src="../assets/sean.webp" width="600" height="658" alt="Sean Lieb">

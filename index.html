@@ -63,11 +63,11 @@
     --navy:#324659;
     --navy-d:#26333f;
     --body:#5c6369;
-    --muted:#949aa1;
+    --muted:#6b7178;
     --line:#e5e7e9;
     --bg:#ffffff;
     --bg-2:#f4f5f6;
-    --orange:#ea4100;
+    --orange:#d63b00;
     --steel:#7aabd9;
     --disp:'Fira Sans',-apple-system,BlinkMacSystemFont,sans-serif;
     --cond:'Fira Sans Condensed',-apple-system,BlinkMacSystemFont,sans-serif;
@@ -150,7 +150,7 @@
   /* TAGLINE BAND */
   .band{background:var(--navy);color:#fff;text-align:center;padding:70px 30px}
   .band p{font-family:var(--disp);font-style:italic;font-weight:300;font-size:clamp(22px,3.2vw,34px);line-height:1.35;max-width:900px;margin:0 auto;color:#eaf0f4}
-  .band p em{font-style:italic;color:var(--steel)}
+  .band p em{font-style:italic;color:#a9cbeb}
 
   /* STATS */
   .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--line)}
@@ -204,7 +204,9 @@
   .tile .pin{position:absolute;top:14px;right:14px;z-index:2;background:var(--orange);color:#fff;font-family:var(--cond);font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px}
   .lst-foot{margin-top:34px;text-align:center}
   .lst-note{font-family:var(--cond);color:var(--muted);margin:6px 0 26px}
-  .lst-note a{color:var(--orange)}
+  .lst-note a{color:var(--orange);text-decoration:underline}
+  footer .logo .lg small{color:#ff7a45}
+  .news-line a,.faq-item p a{text-decoration:underline}
   .lgrid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
   .lcard{display:flex;flex-direction:column;gap:8px;padding:26px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;color:var(--body);transition:background .25s}
   .lcard:hover{background:#f6f7f8}
@@ -295,7 +297,7 @@
   .foot-broker .lbl{font-family:var(--cond);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
   .foot-broker .pill{background:#fff;padding:14px 20px;border-radius:6px;display:inline-flex}
   .foot-broker .pill img{height:30px;width:auto}
-  .foot-bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:8px;font-family:var(--cond);font-size:12px;color:rgba(255,255,255,.5);line-height:1.6}
+  .foot-bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:8px;font-family:var(--cond);font-size:12px;color:rgba(255,255,255,.62);line-height:1.6}
 
   /* TRANSACTIONS */
   .deals .intro{max-width:600px;margin-top:16px;color:var(--body)}
@@ -494,7 +496,7 @@
       <a class="lcard" href="https://www.crexi.com/lease/properties/1172524/arizona-hayden-plaza" target="_blank" rel="noopener"><span class="st lease">For lease</span><h3>Hayden Plaza Pad</h3><div class="ad">12228 N Cave Creek Rd, Phoenix, AZ 85022</div><div class="sp">Drive-thru opportunity · ±2,700 SF</div><div class="pr">Rate on request</div><span class="go">View on Crexi</span></a>
       <a class="lcard" href="https://www.crexi.com/lease/properties/1223460/arizona-shops-at-tuscano" target="_blank" rel="noopener"><span class="st lease">For lease</span><h3>Shops at Tuscano</h3><div class="ad">7435 W Lower Buckeye Rd, Phoenix, AZ 85043</div><div class="sp">Last space available · 1,131 SF</div><div class="pr">Rate on request</div><span class="go">View on Crexi</span></a>
     </div>
-    <div class="lst-foot reveal"><a href="https://www.crexi.com/profile/sean-lieb-seanli" target="_blank" rel="noopener" class="btn btn-ghost">View all properties</a></div>
+    <div class="lst-foot reveal"><a href="/retail-space-for-lease-and-sale" class="btn btn-ghost">View all properties</a></div>
   </div>
 </section>
 
@@ -503,9 +505,9 @@
   <div class="wrap">
     <div class="reveal"><span class="eyebrow">What Sean Does</span><h2 class="sec-head" style="margin-top:16px">Both sides of the deal.</h2></div>
     <div class="spec-grid reveal">
-      <div class="spec-card"><div class="no">01 — LANDLORD REP</div><h3>Landlord Representation</h3><p>Valuation, positioning and lease negotiation that maximize a property's income and long-term value.</p></div>
+      <div class="spec-card"><div class="no">01 — LANDLORD REP</div><h3>Landlord Representation</h3><p>Valuation, positioning and lease negotiation that maximize a property's income and long-term value.</p><a class="more" href="/landlord-representation" style="margin-top:14px">How it works</a></div>
       <div class="spec-card"><div class="no">02 — TENANT REP</div><h3>Tenant Representation</h3><p>Site selection and lease strategy for national, regional and franchise retailers expanding across Arizona.</p><a class="more" href="/tenant-representation" style="margin-top:14px">How it works</a></div>
-      <div class="spec-card"><div class="no">03 — INVESTMENT</div><h3>Investment Sales</h3><p>Acquisitions and dispositions of retail, single-tenant net-leased and value-add assets — sourced to closed.</p></div>
+      <div class="spec-card"><div class="no">03 — INVESTMENT</div><h3>Investment Sales</h3><p>Acquisitions and dispositions of retail, single-tenant net-leased and value-add assets — sourced to closed.</p><a class="more" href="/investment-sales" style="margin-top:14px">How it works</a></div>
     </div>
   </div>
 </section>
@@ -653,34 +655,34 @@
       <p style="font-family:var(--cond);color:var(--body);max-width:600px;margin-top:14px">Retail stories worth watching, hand-picked by Sean — never a competing broker's deal, just the market and the brands shaping it.</p>
     </div>
     <div class="press-strip reveal">
+      <a class="press-item" href="https://azbigmedia.com/real-estate/olivine-welcomes-first-residents-in-paradise-valley-mall-redevelopment/" target="_blank" rel="noopener">
+        <span class="src">AZ Big Media · Dec 2026</span>
+        <span class="hl">Olivine Welcomes First Residents in Paradise Valley Mall Redevelopment</span>
+        <span class="ext">Read article</span>
+      </a>
+      <a class="press-item" href="https://www.franchisetimes.com/franchise_news/cheba-hut-franchisee-triples-down-on-commitment-with-texas-expansion/article_449bea8d-2bd1-4307-a092-a533b0ff3c16.html" target="_blank" rel="noopener">
+        <span class="src">Franchise Times · Dec 2026</span>
+        <span class="hl">Cheba Hut Franchisee Triples Down With Texas Expansion</span>
+        <span class="ext">Read article</span>
+      </a>
+      <a class="press-item" href="https://www.franchisetimes.com/franchise_news/taco-bell-franchisees-use-opco-propco-structure-to-unlock-flexibility/article_8e805f64-2b94-41cd-9cff-508d01e1b584.html" target="_blank" rel="noopener">
+        <span class="src">Franchise Times · Nov 2026</span>
+        <span class="hl">Taco Bell Franchisees Use OpCo/PropCo Structure to Unlock Flexibility</span>
+        <span class="ext">Read article</span>
+      </a>
+      <a class="press-item" href="https://www.franchisetimes.com/franchise_news/why-founder-led-regional-restaurant-brands-are-thriving-while-the-giants-are-struggling/article_4e3a5818-b592-4c95-ab08-8fe060a5158d.html" target="_blank" rel="noopener">
+        <span class="src">Franchise Times · Nov 2026</span>
+        <span class="hl">Why Founder-Led, Regional Restaurant Brands Are Thriving</span>
+        <span class="ext">Read article</span>
+      </a>
+      <a class="press-item" href="https://azbigmedia.com/real-estate/how-local-hobby-retailer-gamers-guild-built-a-flywheel-of-success/" target="_blank" rel="noopener">
+        <span class="src">AZ Big Media · Oct 2026</span>
+        <span class="hl">How Local Hobby Retailer Gamers Guild Built a &quot;Flywheel of Success&quot;</span>
+        <span class="ext">Read article</span>
+      </a>
       <a class="press-item" href="https://azbigmedia.com/real-estate/big-deals/retail/tempe-marketplace-expands-lifestyle-retail-offerings/" target="_blank" rel="noopener">
         <span class="src">AZ Big Media · Aug 2026</span>
         <span class="hl">Tempe Marketplace Expands Lifestyle Retail Offerings</span>
-        <span class="ext">Read article</span>
-      </a>
-      <a class="press-item" href="https://azbigmedia.com/real-estate/vestar-secures-approval-for-90-acre-laveen-towne-center/" target="_blank" rel="noopener">
-        <span class="src">AZ Big Media · Sep 2025</span>
-        <span class="hl">Vestar Secures Approval for 90-Acre Laveen Towne Center</span>
-        <span class="ext">Read article</span>
-      </a>
-      <a class="press-item" href="https://azbigmedia.com/real-estate/thompson-thrift-breaks-ground-on-south-tempe-square/" target="_blank" rel="noopener">
-        <span class="src">AZ Big Media · Aug 2025</span>
-        <span class="hl">Thompson Thrift Breaks Ground on South Tempe Square</span>
-        <span class="ext">Read article</span>
-      </a>
-      <a class="press-item" href="https://www.franchisetimes.com/franchise_news/gong-cha-strikes-milestone-50-unit-texas-deal-announces-new-owner/article_80864caf-fdb7-4472-ab58-c454f60dc85e.html" target="_blank" rel="noopener">
-        <span class="src">Franchise Times · Growth</span>
-        <span class="hl">Gong Cha Strikes Milestone 50-Unit Texas Deal</span>
-        <span class="ext">Read article</span>
-      </a>
-      <a class="press-item" href="https://www.franchisetimes.com/franchise_news/tropical-smoothie-franchisee-expands-portfolio-with-shipley-donuts/article_ad31eb16-475d-4079-a194-9af9967f324a.html" target="_blank" rel="noopener">
-        <span class="src">Franchise Times · Growth</span>
-        <span class="hl">Tropical Smoothie Franchisee Expands Portfolio With Shipley Donuts</span>
-        <span class="ext">Read article</span>
-      </a>
-      <a class="press-item" href="https://azbigmedia.com/business/just-in-time-for-shopping-season-aritzia-opens-in-fashion-square/" target="_blank" rel="noopener">
-        <span class="src">AZ Big Media · Dec 2025</span>
-        <span class="hl">Aritzia Opens in Scottsdale Fashion Square</span>
         <span class="ext">Read article</span>
       </a>
     </div>
